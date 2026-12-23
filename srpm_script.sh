@@ -62,6 +62,7 @@ configs_to_enable=(
   CONFIG_OPENPAX_MPROTECT
   CONFIG_OPENPAX_EMUTRAMP
   CONFIG_OPENPAX_EMUTRAMP_DEFAULT
+  CONFIG_SECURITY_PERF_EVENTS_RESTRICT
 )
 
 configs_to_disable=(
@@ -147,6 +148,10 @@ configs_to_disable=(
   # Stream Control Transmission Protocol (SCTP)
   # https://www.kernelconfig.io/CONFIG_IP_SCTP
   CONFIG_IP_SCTP
+
+  # Multipath TCP (MPTCP)
+  # https://www.kernelconfig.io/CONFIG_MPTCP
+  CONFIG_MPTCP
 
   ############################################################
   ####### Features for mobile carriers / datacenters #########
